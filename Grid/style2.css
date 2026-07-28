@@ -1,0 +1,28 @@
+.categories{
+    display: grid;
+
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+
+    grid-auto-rows: 200px;
+    grid-auto-columns: 200px;
+    gap: 50px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 5%;
+}
+
+.category{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.category img{
+    width: 100%;
+    height: 90%;
+    object-fit: cover;
+}
+
