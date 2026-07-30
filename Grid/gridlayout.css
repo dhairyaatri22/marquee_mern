@@ -1,0 +1,88 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Amatic SC', cursive;
+    }
+
+    .container {
+
+        width: 75%;
+        height: 90vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows:
+            80px 1fr 1fr 70px;
+        gap: 15px;
+    }
+
+    header {
+        background: orange;
+        grid-column: 1/4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 30px;
+        color: white;
+        font-weight: bold;
+    }
+
+    aside {
+        background: #ff6600;
+        grid-row: 2/4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        color: white;
+        font-weight: bold;
+    }
+
+    .content1 {
+        background: #d90000;
+        grid-column: 2/4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        color: white;
+        font-weight: bold;
+    }
+
+    .content2 {
+        background: #d900ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        color: white;
+        font-weight: bold;
+    }
+
+    .content3 {
+        background: #d900ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        color: white;
+        font-weight: bold;
+    }
+
+    footer {
+        background: orange;
+        grid-column: 1/4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 30px;
+        color: white;
+        font-weight: bold;
+    }

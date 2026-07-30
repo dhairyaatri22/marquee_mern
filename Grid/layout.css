@@ -19,7 +19,7 @@ body{
     display:grid;
     grid-template-columns:380px 430px 430px;
     grid-template-rows:290px 290px 320px;
-    gap:26px;
+    gap:25px;
 }
 
 .card{
@@ -56,7 +56,7 @@ body{
 
 .custom img{
     width:280px;
-    top:65px;
+    top:100px;
     left:50%;
     transform:translateX(-50%);
 }
